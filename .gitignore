@@ -1,0 +1,13 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Environment — never commit real secrets
+.env
+.env.local
+.env.*.local
+
+# Misc
+.DS_Store
+*.log
